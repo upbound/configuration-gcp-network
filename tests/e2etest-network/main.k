@@ -7,7 +7,7 @@ _items = [
         metadata.name: "e2e-test-network"
         spec= {
             crossplane.autoUpgrade.channel: "None"
-            crossplane.version = "2.0.2-up.5"
+            crossplane.version = "2.5.0-up.1"
             defaultConditions: ["Ready"]
             manifests: [
                 platformgcpv1alpha1.Network{
